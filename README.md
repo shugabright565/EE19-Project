@@ -93,7 +93,7 @@ of a concrete surface, and view the result.
     <tr>
       <td>Joe, Abraham Etim</td>
       <td>22/EG/EE/1979</td>
-      <td>abrahamjoe597</td>
+      <td>abrahamjoe597-cloud</td>
     </tr>
     <tr>
       <td>Okon, Ephraim Nsemeke</td>
