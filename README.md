@@ -106,9 +106,14 @@ of a concrete surface, and view the result.
       <td>heaven-5</td>
     </tr>
     <tr>
-      <td>Robson, Israel Bassey</td>
-      <td>22/EG/EE/2019</td>
-      <td>Israelrob01</td>
+      <td>Ekamba, Ifiok Inok</td>
+      <td>22/EG/EE/2119</td>
+      <td>Ekamba1</td>
+    </tr>
+    <tr>
+      <td>Raphael, Abasiekeme Nkanga</td>
+      <td>22/EG/EE/2009</td>
+      <td>Randyfx01</td>
     </tr>
     <tr>
       <td>Emaido, Emmanuel Ediomo</td>
@@ -119,6 +124,11 @@ of a concrete surface, and view the result.
       <td>Kokobassey, David Bassey</td>
       <td>22/EG/EE/2049</td>
       <td>Kokobdavid-alt</td>
+    </tr>
+    <tr>
+      <td>Uche, Unity Nwafor</td>
+      <td>22/EG/EE/2059</td>
+      <td>Ekamba1</td>
     </tr>
       <tr>
       <td>Arikibe, Bright Ugochukwu</td>
@@ -145,7 +155,7 @@ of a concrete surface, and view the result.
 
 <hr>
 
-<h2>Contributors' Comments</h2>
+<h2>Team Perspectives</h2>
 <p>
 Crack detection is a small but important example of how engineering and technology intersect to solve
 real world problems. A model that can flag cracked concrete quickly and consistently gives engineers
