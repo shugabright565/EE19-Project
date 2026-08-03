@@ -128,7 +128,7 @@ of a concrete surface, and view the result.
     <tr>
       <td>Uche, Unity Nwafor</td>
       <td>22/EG/EE/2059</td>
-      <td>Ekamba1</td>
+      <td>ucheunity5-spec</td>
     </tr>
       <tr>
       <td>Arikibe, Bright Ugochukwu</td>
